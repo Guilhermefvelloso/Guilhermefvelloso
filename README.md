@@ -88,3 +88,18 @@ Plataforma de monitoramento e gerenciamento de energia solar baseada em IoT, des
 [![Repositório](https://img.shields.io/badge/Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Guilhermefvelloso/ecoflow-manager)
 [![Acessar projeto](https://img.shields.io/badge/Acessar_projeto-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://ecoflow-manager.vercel.app/)
 
+
+## Outros projetos
+
+| Projeto | O que é | Links |
+|---|---|---|
+| **Hidra** | Calculadora de comprimento equivalente para sistemas hidráulicos, com memorial de cálculo | [Repositório](https://github.com/Guilhermefvelloso/hidra) · [Acessar](https://hidra-flax.vercel.app/) |
+| **Portfólio** | Meu site pessoal, em português e inglês, com tema claro e escuro | [Repositório](https://github.com/Guilhermefvelloso/portfolio) · [Acessar](https://portfolio-guilhermefevelloso.vercel.app/) |
+
+## Estudos
+
+| Repositório | Conteúdo |
+|---|---|
+| [padroes-de-projeto](https://github.com/Guilhermefvelloso/padroes-de-projeto) | Padrões de projeto em Java |
+| [apis-django](https://github.com/Guilhermefvelloso/apis-django) | APIs de gerenciamento de tarefas em Python e Django |
+| [exercicios-web](https://github.com/Guilhermefvelloso/exercicios-web) | Exercícios com HTML, CSS e JavaScript |
